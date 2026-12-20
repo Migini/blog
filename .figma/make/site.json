@@ -1,0 +1,10 @@
+{
+  "description": "Create, organize, and publish blog posts with an intuitive platform designed to help writers share ideas and grow their audience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
