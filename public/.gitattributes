@@ -1,2 +1,15 @@
-# AgentPlat packages this default favicon directly from source without LFS hydration.
-favicon.png -filter -diff -merge -text
+# Vercel does not resolve Git LFS pointers, so everything under public/ must be
+# stored as real bytes in the repository rather than as LFS objects. The repo
+# root marks binary files (such as *.png) as LFS; this file overrides that for
+# static assets that ship in the build.
+*.png -filter -diff -merge -text
+*.jpg -filter -diff -merge -text
+*.jpeg -filter -diff -merge -text
+*.webp -filter -diff -merge -text
+*.gif -filter -diff -merge -text
+*.svg -filter -diff -merge -text
+*.ico -filter -diff -merge -text
+*.mp4 -filter -diff -merge -text
+*.webm -filter -diff -merge -text
+*.woff -filter -diff -merge -text
+*.woff2 -filter -diff -merge -text
